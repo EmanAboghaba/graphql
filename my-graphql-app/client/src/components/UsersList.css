@@ -1,0 +1,72 @@
+/* UsersList.css */
+
+.users-list-container {
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-width: 600px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.users-list-container h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.users-list-container ul {
+  list-style: none; /* Remove default bullet points */
+  padding: 0;
+}
+
+.users-list-container li {
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-wrap: wrap; /* Allow content to wrap on smaller screens */
+  justify-content: space-between;
+  align-items: center;
+}
+
+.users-list-container li strong {
+  color: #007bff;
+  font-size: 1.1em;
+}
+
+.users-list-container li span {
+  font-size: 0.9em;
+  color: #666;
+  margin-left: 10px; /* Space out company info */
+}
+
+.users-list-container p {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
+
+/* Styles for loading and error messages */
+.users-list-container .loading,
+.users-list-container .error {
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+.users-list-container .loading {
+  background-color: #e0f7fa;
+  color: #007bff;
+}
+
+.users-list-container .error {
+  background-color: #ffebee;
+  color: #d32f2f;
+  border: 1px solid #d32f2f;
+}
